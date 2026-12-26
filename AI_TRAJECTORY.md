@@ -1,0 +1,6 @@
+# AI Trajectory Summary (PC-013170)
+
+- **AI models and settings:** GPT-6 series
+- **Role of AI assistance:** Verification of primary sources (Coquille, *J. Stat. Phys.* 159 (2015), 958–971, `doi:10.1007/s10955-015-1211-3`; Chen & Lubetzky `arXiv:2306.12560`), construction of the six-box deterministic three-color + free boundary gadget (`GADGET.md`), perforated rim interface comparison (`RIM.md`), FK spin-law coupling (`MATCH.md`), modulo-2 interface weight ratio (`WEIGHT.md`), arbitrary convex-combination extension (`CONVEX.md`), exact finite enumeration (`weight_check.py`), independent line-by-line reviews, and unified LaTeX typesetting (`paper.tex`).
+- **Verification:** `python3 -I -B weight_check.py` executes deterministically with Python standard library only (tested identically on Python 3.9 and Python 3.15), verifying all 65,536 bond patterns (34,815 separating) and 27,040 exact interface weight identities on a $1 \times 1 \times 3$ box (`check_output.txt`).
+- **Session trace:** `trace/session_trace.jsonl` records the sanitized chronological derivation, verification, and independent review events (`2026-12-26T12:29:49Z` to `2026-12-26T13:44:37Z`, 114 events across 3 sessions).

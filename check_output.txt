@@ -1,0 +1,2 @@
+16 bonds, 65536 patterns, 34815 separating
+7775 with additional closed edges, 27040 interface identities passed

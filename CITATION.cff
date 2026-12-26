@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Deterministic Three-Color Boundary Attainability of the Reversed Dobrushin Mixture in the 3D Potts Model (PC-013170)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: 2026-12-26
+license: CC-BY-4.0
